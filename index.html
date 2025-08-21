@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <div class="logo-container">
+            <img src="images/logo.jpg" alt="Game Logo" class="logo">
+			<p><b>By LA Majozi</b></p>
+        </div>
+        
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between <span class="range">1</span> and <span class="range">100</span></p>
+        
+        <div class="input-container">
+            <input type="number" id="guessInput" placeholder="Enter your guess..." min="1" max="100">
+        </div>
+        
+        <button id="checkBtn">Check</button>
+        <button id="resetBtn">Reset</button>
+        
+        <div id="message" class="message"></div>
+        
+        <div class="attempts">Attempts: <span id="attemptsCount">0</span></div>
+    </div>
+
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <h2>🎉 Congratulations! 🎉</h2>
+            <p>You guessed the number in <span id="finalAttempts"></span> attempts!</p>
+            <button id="playAgainBtn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
